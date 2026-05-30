@@ -36,6 +36,11 @@ function Form() {
         }
       } catch (error) {
         console.error("Error fetching roles:", error);
+        setRoleOptions([
+              { value: 'developer', label: 'Developer' },
+              { value: 'designer', label: 'Designer' },
+              { value: 'manager', label: 'Manager' },
+            ])
         setApiError("Could not load roles. Please try again later.");
       } finally {
         setIsLoadingRoles(false); // Stop showing the loading indicator
